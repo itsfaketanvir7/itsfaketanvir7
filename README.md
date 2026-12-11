@@ -4,7 +4,7 @@
 **Programming Languages:** Python, C++, Java, Kotlin, PHP, HTML5 |
 **Frameworks & Technologies:** .NET, Flask, Next.js, NestJS, Node.js, Web3.js |
 **Database & Tools:** MySQL, Firebase, Oracle, Pandas, NumPy, PyTorch, Anaconda |
-**Cloud & DevOps:** Google Cloud, Cloudflare, OpenStack, Apache, Git |
+**Cloud & DevOps:** Google Cloud, Cloudflare, OpenStack, Apache, Git 
 
 
 ## 🌐 Socials:
